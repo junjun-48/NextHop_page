@@ -4,44 +4,84 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>NEXTHOP | もう、2軒目探しに迷わない。</title>
-    <meta name="description" content="NEXTHOPは現在地から次に行きたいスポットを瞬時に提案するアプリです。居酒屋・バー・ダーツなど2軒目に最適な場所を簡単に検索できます。" />
+    <meta
+      name="description"
+      content="NEXTHOPは現在地から次に行きたいスポットを瞬時に提案するアプリです。居酒屋・バー・ダーツなど2軒目に最適な場所を簡単に検索できます。"
+    />
     <meta name="robots" content="index, follow" />
     <!-- Replace the canonical URL with your production domain -->
     <link rel="canonical" href="https://junjun-48.github.io/NextHop_page/" />
     <!-- Open Graph -->
     <meta property="og:site_name" content="NEXTHOP" />
     <meta property="og:title" content="NEXTHOP | もう、2軒目探しに迷わない。" />
-    <meta property="og:description" content="現在地から次に行きたいスポットを瞬時に提案するアプリ。居酒屋、バー、ダーツなど幅広いジャンルに対応。" />
+    <meta
+      property="og:description"
+      content="現在地から次に行きたいスポットを瞬時に提案するアプリ。居酒屋、バー、ダーツなど幅広いジャンルに対応。"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://junjun-48.github.io/NextHop_page/" />
-    <meta property="og:image" content="https://junjun-48.github.io/NextHop_page/assets/image/app_image.png" />
+    <meta
+      property="og:url"
+      content="https://junjun-48.github.io/NextHop_page/"
+    />
+    <meta
+      property="og:image"
+      content="https://junjun-48.github.io/NextHop_page/assets/image/app_image.png"
+    />
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="NEXTHOP | もう、2軒目探しに迷わない。" />
-    <meta name="twitter:description" content="現在地から次に行きたいスポットを瞬時に提案するアプリ。" />
+    <meta
+      name="twitter:title"
+      content="NEXTHOP | もう、2軒目探しに迷わない。"
+    />
+    <meta
+      name="twitter:description"
+      content="現在地から次に行きたいスポットを瞬時に提案するアプリ。"
+    />
     <!-- 検索向けキーワード（任意） -->
-    <meta name="keywords" content="NEXTHOP, 2軒目, 居酒屋, バー, ダーツ, ローカル検索, アプリ" />
+    <meta
+      name="keywords"
+      content="NEXTHOP, 2軒目, 居酒屋, バー, ダーツ, ローカル検索, アプリ"
+    />
     <!-- 外部CSSの読み込み -->
     <link rel="stylesheet" href="assets/css/style.css" />
 
     <!-- JSON-LD 構造化データ: WebSite / WebPage -->
     <script type="application/ld+json">
-    {
-      "@context": "https://junjun-48.github.io/NextHop_page/",
-      "@graph": [
-        {
-          "@type": "WebSite",
-          "name": "NEXTHOP",
-          "url": "https://junjun-48.github.io/NextHop_page/"
-        },
-        {
-          "@type": "WebPage",
-          "name": "NEXTHOP | もう、2軒目探しに迷わない。",
-          "description": "NEXTHOPは現在地から次に行きたいスポットを瞬時に提案するアプリです。",
-          "url": "https://junjun-48.github.io/NextHop_page/"
-        }
-      ]
-    }
+      {
+        "@context": "https://junjun-48.github.io/NextHop_page/",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "NEXTHOP",
+            "url": "https://junjun-48.github.io/NextHop_page/"
+          },
+          {
+            "@type": "WebPage",
+            "name": "NEXTHOP | もう、2軒目探しに迷わない。",
+            "description": "NEXTHOPは現在地から次に行きたいスポットを瞬時に提案するアプリです。",
+            "url": "https://junjun-48.github.io/NextHop_page/"
+          }
+        ]
+      }
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-6L49B3DV8G"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-6L49B3DV8G");
+
+      gtag("event", "button_click", {
+        button_name: "signup_button",
+        page_location: window.location.href,
+      });
     </script>
   </head>
   <body>
@@ -67,11 +107,27 @@
           <div class="btn-group">
             <a
               href="https://apps.apple.com/jp/app/nexthop/id6762070467"
+              onclick="
+                gtag('event', 'click_iOS_download', {
+                  event_category: 'button_click',
+                  event_label: 'iOS_download_button',
+                })
+              "
               class="btn btn-pink"
               >App Store</a
             >
             <!-- <a href="#" class="btn btn-blue">Google Play</a> -->
-            <a href="#" class="btn btn-blue">Google Play coming soon</a>
+            <a
+              href="#"
+              class="btn btn-blue"
+              onclick="
+                gtag('event', 'click_Google_Play_download', {
+                  event_category: 'button_click',
+                  event_label: 'Google_Play_download_button',
+                })
+              "
+              >Google Play coming soon</a
+            >
           </div>
         </div>
       </div>
